@@ -1,0 +1,17 @@
+.flex {
+  display: flex;
+}
+
+.items_center{
+  align-items: center;
+}
+.justify_center{
+  justify-content: center;
+}
+
+.column_gap{
+  column-gap: 15px;
+}
+.column_flex{
+  flex-direction: column;
+}

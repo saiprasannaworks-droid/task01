@@ -1,0 +1,14 @@
+:root {
+  --primary-color: #3498db;      /* Blue */
+  --secondary-color: #2ecc71;    /* Green */
+  --background-color: #FEFCFB;   /* Light gray */
+  --text-color: #333;            /* Dark gray */
+  --button-color:#FA7436;
+  --title-color:#404040;
+  --para-color:#666666;
+  --footer-color: #FFFFFF;
+}
+
+body {
+ background-color: #FEFCFB;
+}
